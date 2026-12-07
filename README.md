@@ -1,8 +1,11 @@
 New Creation Church app (NCCK app)
 
 7.5.81
+* यीशु के शब्द लाल रंग में (ऑन कर सकते हैं)
 * HD Wallpaper
 * HD Voice instruction
+* स्क्रॉल थम्ब गीत पुस्तक में (जिसे पकड़कर ऊपर नीचे कर सकते हैं)
+* ऐप शेयर कर सकते हैं
 
 7.5.73 (333)
 * Moderate and Heavy एनीमेशन
